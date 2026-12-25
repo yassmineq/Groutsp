@@ -39,6 +39,15 @@
       "color": "#B07A12",
       "link": "https://chat.whatsapp.com/ZZZZZZZZZZZZZZZZZZZZ",
       "button": "انضم الآن"
+    },
+     {
+      "id": "taarof arab",
+      "name": "تعارف العرب",
+      "image": "https://picsum.photos/seed/kolchi1/400",
+      "bg": "#DEE9FB",
+      "color": "#2F55D4",
+      "link": "https://chat.whatsapp.com/XXXXXXXXXXXXXXXXXXXX",
+      "button": "انضم الآن"
     }
   ],
   "notifications": []
