@@ -51,6 +51,15 @@
       "color": "#3F8F4B",
       "link": "https://chat.whatsapp.com/YYYYYYYYYYYYYYYYYYYY",
       "button": "انضم الآن"
+    },
+    {
+      "id": "arabe",
+      "name": "تعارف العرب",
+      "image": "https://picsum.photos/seed/kolchi3/400",
+      "bg": "#FDF9C9",
+      "color": "#B07A12",
+      "link": "https://chat.whatsapp.com/ZZZZZZZZZZZZZZZZZZZZ",
+      "button": "انضم الآن"
     }
   ],
   "notifications": []
