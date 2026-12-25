@@ -1,0 +1,39 @@
+{
+  "app": {
+    "title": "مجموعات واتساب",
+    "emoji": "",
+    "title_color": "#4CA154",
+    "background": "#F9FAFC",
+    "notify_new_groups": true
+  },
+  "groups": [
+    {
+      "id": "programming",
+      "name": "مجموعة البرمجة",
+      "image": "https://picsum.photos/seed/kolchi1/400",
+      "bg": "#DEE9FB",
+      "color": "#2F55D4",
+      "link": "https://chat.whatsapp.com/XXXXXXXXXXXXXXXXXXXX",
+      "button": "انضم الآن"
+    },
+    {
+      "id": "design",
+      "name": "مجموعة التصميم",
+      "image": "https://picsum.photos/seed/kolchi2/400",
+      "bg": "#E2FBE8",
+      "color": "#3F8F4B",
+      "link": "https://chat.whatsapp.com/YYYYYYYYYYYYYYYYYYYY",
+      "button": "انضم الآن"
+    },
+    {
+      "id": "english",
+      "name": "مجموعة الإنجليزية",
+      "image": "https://picsum.photos/seed/kolchi3/400",
+      "bg": "#FDF9C9",
+      "color": "#B07A12",
+      "link": "https://chat.whatsapp.com/ZZZZZZZZZZZZZZZZZZZZ",
+      "button": "انضم الآن"
+    }
+  ],
+  "notifications": []
+}
