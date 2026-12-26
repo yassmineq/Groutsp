@@ -48,6 +48,15 @@
       "color": "#2F55D4",
       "link": "https://chat.whatsapp.com/XXXXXXXXXXXXXXXXXXXX",
       "button": "انضم الآن"
+    },
+    {
+      "id": "taarof pro",
+      "name": "تعارف برو",
+      "image": "https://picsum.photos/seed/kolchi2/400",
+      "bg": "#E2FBE8",
+      "color": "#3F8F4B",
+      "link": "https://chat.whatsapp.com/YYYYYYYYYYYYYYYYYYYY",
+      "button": "انضم الآن"
     }
   ],
   "notifications": []
